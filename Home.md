@@ -48,3 +48,33 @@ The components of the Music Maker are listed below:
 * 1 Buzzer - $0.99 [13]
 * 1 GY-80 3-Axis Gyroscope - $19.34 [14]
 * Total Price - $39.12
+
+# References
+1.	"L3G4200D Tripple Axis Gyroscope + Arduino." Bildr.org. Bildr, 15 June 2011. Web. 02 May 2016. <http://bildr.org/2011/06/l3g4200d-arduino/>.
+
+2.	"IR Receiver Diode - TSOP38238." Robot Shop. Robot Shop Inc., 2016. Web. 3 Mar. 2016. <http://www.robotshop.com/en/ir-receiver-diode-tsop38238.html?gclid=CLqQq_vNo8sCFcskhgodx9kD7w>.
+
+3.	"1/4W 1K OHM Resistor." Opentip.com. Opentip, 2016. Web. 01 May. 2016. <http://www.opentip.com/product_info.php?products_id=1886114>.
+
+4.	"1/4W 10 OHM Resistor." Opentip.com. Opentip, 2016. Web. 01 May. 2016. <http://www.opentip.com/product_info.php?products_id=4160943>.
+
+5.	"100pcs Tactile Push Button Switch Momentary Tact 6x6x5mm DIP Through Hole 4pin | EBay." EBay. EBay, 2016. Web. 03 Mar. 2016. <http://www.ebay.com/itm/like/261851293559?ul_noapp=true&chn=ps&lpid=82>.
+
+6.	"Arduino UNO R3 Development Board Microcontroller." Newegg.com. New Egg, 2016. Web. 03 Mar. 2016. <http://www.newegg.com/Product/Product.aspx?Item=9SIA7BF2K19064&nm_mc=KNC-GoogleMKP-PC&cm_mmc=KNC-GoogleMKP-PC-_-pla-_-Gadgets-_-9SIA7BF2K19064&gclid=CLyhidmIpcsCFZNZhgoddX8OIg&gclsrc=aw.ds>.
+
+7.	"920-0008-01 (per Piece) SchmartBoard | Mouser." Mouser.com. Mouser Electronics, 2016. Web. 03 Mar. 2016. <http://www.mouser.com/ProductDetail/SchmartBoard/920-0008-01-per-piece/?qs=A6MsUmktA0ybBJjOmChibA%3D%3D&gclid=CN-4qr6JpcsCFcNehgodr_YLqQ>.
+
+8.	"Tiny Breadboard." Adafruit.com. Adafruit, n.d. Web. 03 Mar. 2016. <https://www.adafruit.com/products/65?gclid=CIiWnYeKpcsCFQ9Zhgod5dMJKw>.
+
+9.	"B10K Linear Potentiometer (Breadboard Friendly)." OddWires.com. OddWires, 2016. Web. 01 May 2016. <http://www.oddwires.com/b10k-linear-potentiometer-breadboard-friendly/?gclid=CLLB7NzPucwCFQUFaQodoscNbg>.
+
+10.	"Standard LEDs - Through Hole Blue Round LED." Mouser.com. Mouser Electronics, 2016. Web. 01 May 2016. <http://www.mouser.com/ProductDetail/Cree-Inc/C503B-BCS-CV0Z0461/?qs=UHyCXFkX5Ex3pZZMTHReQQ%3D%3D&gclid=CLLK673QucwCFQgxaQod6hoOGg>.
+
+11.	"Photo Cell (CdS Photoresistor)." Adafruit.com. Adafruit, n.d. Web. 01 May 2016. <https://www.adafruit.com/products/161?gclid=CMWH593RucwCFY-DaQodJqkJ5w>.
+
+12.	"NTC 10D-11 Copper Manganese Thermistors." Miniinthebox.com. Mini in the Box, 2016. Web. 01 May 2016. <http://www.miniinthebox.com/ntc-10d-11-copper-manganese-thermistors-10-pcs_p1942048.html?currency=USD&litb_from=paid_adwords_shopping&utm_source=google_shopping&utm_medium=cpc&adword_mt=&adword_ct=94710053401&adword_kw=&adword_pos=1o5&adword_pl=&adword_net=g&adword_tar=&adw_src_id=1364803665_328601281_21739983481_pla-146295410698&gclid=CJH6qp_YucwCFYSAaQodGnQO2Q>.
+
+13.	"Piezo Transducer 85dB 5Vp-p." Jameco.com. Jameco Electronics, 2016. Web. 01 May 2016. <http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&productId=2210968&catalogId=10001&langId=-1&CID=GOOG&gclid=CPidwabbucwCFYM2aQodck8NRA>.
+
+
+14.	"GY-80 - Multi Sensor Board." Selfbuilt.net. Selfbuilt, n.d. Web. 01 May 2016. <http://selfbuilt.net/shop/gy-80-inertial-management-unit>.
