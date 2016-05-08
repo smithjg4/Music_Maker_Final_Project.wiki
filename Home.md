@@ -33,3 +33,18 @@ Three LEDs (red, green, and yellow) are used to add visual output to the Music M
 A clock is implemented in the code to keep the songs in time. The clock pulses every ten seconds using the Arduino Uno's internal oscillator. The tone of the buzzer can then be changed by counting clock HIGH pulses and outputting new values at the appropriate time.
 
 # What is in the Music Maker?
+The components of the Music Maker are listed below:
+* 1 IR TSOP 382 38 kHz receiver - $1.95 [2]
+* 4 1000 Ohm Resistors - $0.40 [3]
+* 2 10 Ohm Resistors - $0.12 [4]
+* 1 Tactile Push Button - $1.63 [5]
+* 1 Potentiometer -$0.89 [6]
+* 1 Arduino Uno - $5.97 [7]
+* Wires - $0.46 [8]
+* 1 Breadboard - $4.00 [9]
+* 3 LEDs - $0.63 [10]
+* 1 Photo Resistor - $0.95 [11]
+* 1 Thermistor - $1.79 [12]
+* 1 Buzzer - $0.99 [13]
+* 1 GY-80 3-Axis Gyroscope - $19.34 [14]
+* Total Price - $39.12
