@@ -1,0 +1,9 @@
+## My Midterm Project
+
+For my midterm project, I used the gyroscope in the GY-80 module to detect tilt in the X-axis. This input was then used to vary the pitch of a note being played on a buzzer driven by a square wave from a digital output pin on an Arduino Uno. A push button switched between modes where the device would either play discrete notes from the Western scale or would continuously vary the frequency of the note being played. A bi-color LED indicated which mode was selected.
+
+## So What's the Difference?
+
+For my final project, I added onto and expanded my midterm project. The same tilt to change the note functionality was kept with some additions. I added song playing capabilities and diverse sensory input. The additional sensors were a photo resistor, a thermistor, and an infrared (IR) sensor. I had to figure out to wire these sensors to feed inputs into the Arduino and then interpret the inputs. The IR sensor was digital and therefore was able to be fed directly into a digital input port. However, the photo resistor and the thermistor were a bit more complicated to implement. They each individually had to be wired in series with a resistor or two between the Arduino's ground and 3.3 V port. The voltage drop could then be picked off from between the sensor and the resistors and fed into an analog input port. The input analog value then showed the light intensity of the temperature.
+
+The songs were included in the project as integer arrays. Each integer in the array corresponded to a pitch to be played. These pitches were then fed to the buzzer in time with the music using an internal clock. The result was a simple way to input and hear some classic songs!
