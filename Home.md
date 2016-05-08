@@ -1,9 +1,11 @@
 Welcome to the Music_Maker_Final_Project wiki!
 
-# What is the Music Maker?
+# The Music Maker
+
+## What is the Music Maker?
 The Music Maker is an embedded system that allows the user to create music in different ways. This includes using sensory input to playback prerecorded songs, or tilting a gyroscope to play individual notes. LEDs also flash in response to the music. This device allows the user to explore digitally created music and offers a unique, hand-operated tilt input to control the music produced by the Music Maker. In addition, the device is fully customizable, leaving room to use different sensors and to embed different songs and tempos.
 
-# What does the Music Maker do?
+## What does the Music Maker do?
 The Music maker has two main functions. The first is to use a buzzer to play music that varies with a tilt. The GY-80 module includes a three-axis gyroscope that is used to detect tilt in the X-axis. The value of this tilt then correlates with the frequency being played. This function actually consists of two separate modes. In the pitch mode, the gyroscope shifts between discrete musical notes that are in the Western musical scale. This mode is indicated by a green LED. This is in contrast to the second mode where the gyroscope varies continuously between pitches by playing every integer frequency in between. A red LED indicates this mode.
 
 The second function of the Music Maker is for using sensory input to play songs. Three sensors are used. The first is a photo resistor to detect changes in light intensity. The second is a thermistor to detect changes in temperature. The third is 38 kHz infrared (IR) sensor. These sensors activate the following songs:  
@@ -13,10 +15,10 @@ The second function of the Music Maker is for using sensory input to play songs.
 
 While a song is playing on the Music Maker, the Y-axis value of the gyroscope is also utilized. The tempo of the current song changes depending on the angle of tilt from very slow to very fast.
 
-# How does the Music Maker work?
+## How does the Music Maker work?
 The Music Maker takes inputs from the sensors and uses code to trigger various outputs.
 
-The GY-80 module communicates with the Arduino Uno board using I2C Serial Protocol. The chip includes an accelerometer, magnetometer, thermometer, and barometer, but readings were only taken from the gyroscope for this project. When the device is first turned on, the gyroscope calibrates by reading in values from the module sitting on a flat surface. These initial values are used throughout the rest of the program to determine the tilt of the gyroscope. If the difference between the initial value and the current measured value is large enough, the pitch of frequency would change. 
+The GY-80 module communicates with the Arduino Uno board using I2C Serial Protocol. The chip includes an accelerometer, magnetometer, thermometer, and barometer, but readings were only taken from the gyroscope for this project using source code [1]. When the device is first turned on, the gyroscope calibrates by reading in values from the module sitting on a flat surface. These initial values are used throughout the rest of the program to determine the tilt of the gyroscope. If the difference between the initial value and the current measured value is large enough, the pitch of frequency would change. 
 
 The photo resistor is wired between ground and 3.3 volts in series with a 1k Ohm resistor. There is also a connection  between analog pin 0 and the connection between the photo resistor and resistor. This allows the analog pin to read the voltage drop over the photo resistor. As the light hitting the photo resistor diminishes from the lights going out, the resistance and therefore the voltage drop increases. The pin reads in an analog value from 0 to 1023 corresponding to 0 to 3.3 volts. When the Arduino detects a value above 550, the “Halloween Theme song” iss played.
 
@@ -32,7 +34,7 @@ Three LEDs (red, green, and yellow) are used to add visual output to the Music M
 
 A clock is implemented in the code to keep the songs in time. The clock pulses every ten seconds using the Arduino Uno's internal oscillator. The tone of the buzzer can then be changed by counting clock HIGH pulses and outputting new values at the appropriate time.
 
-# What is in the Music Maker?
+## What is in the Music Maker?
 The components of the Music Maker are listed below:
 * 1 IR TSOP 382 38 kHz receiver - $1.95 [2]
 * 4 1000 Ohm Resistors - $0.40 [3]
@@ -49,7 +51,7 @@ The components of the Music Maker are listed below:
 * 1 GY-80 3-Axis Gyroscope - $19.34 [14]
 * Total Price - $39.12
 
-# References
+## References
 1.	"L3G4200D Tripple Axis Gyroscope + Arduino." Bildr.org. Bildr, 15 June 2011. Web. 02 May 2016. <http://bildr.org/2011/06/l3g4200d-arduino/>.
 
 2.	"IR Receiver Diode - TSOP38238." Robot Shop. Robot Shop Inc., 2016. Web. 3 Mar. 2016. <http://www.robotshop.com/en/ir-receiver-diode-tsop38238.html?gclid=CLqQq_vNo8sCFcskhgodx9kD7w>.
