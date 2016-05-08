@@ -2,6 +2,7 @@ Welcome to the Music_Maker_Final_Project wiki!
 
 # The Music Maker
 Joshua Smith
+
 5/8/2016
 
 ## What is the Music Maker?
