@@ -55,7 +55,8 @@ The components of the Music Maker are listed below:
 * 1 Thermistor - $1.79 [12]
 * 1 Buzzer - $0.99 [13]
 * 1 GY-80 3-Axis Gyroscope - $19.34 [14]
-* Total Price - $39.12
+
+### Total Price - $39.12
 
 ## References
 1.	"L3G4200D Tripple Axis Gyroscope + Arduino." Bildr.org. Bildr, 15 June 2011. Web. 02 May 2016. <http://bildr.org/2011/06/l3g4200d-arduino/>.
