@@ -4,6 +4,9 @@ Joshua Smith
 5/8/2016
 
 ## What is the Music Maker?
+
+![](https://github.com/smithjg4/Music_Maker_Final_Project/blob/master/Media/387%20Final%20Project%20Picture%20(1).JPG)
+
 The Music Maker is an embedded system that allows the user to create music in different ways. This includes using sensory input to playback prerecorded songs, or tilting a gyroscope to play individual notes. LEDs also flash in response to the music. This device allows the user to explore digitally created music and offers a unique, hand-operated tilt input to control the music produced by the Music Maker. In addition, the device is fully customizable, leaving room to use different sensors and to embed different songs and tempos.
 
 ## What does the Music Maker do?
@@ -17,7 +20,9 @@ The second function of the Music Maker is for using sensory input to play songs.
 While a song is playing on the Music Maker, the Y-axis value of the gyroscope is also utilized. The tempo of the current song changes depending on the angle of tilt from very slow to very fast.
 
 ## How does the Music Maker work?
-The Music Maker takes inputs from the sensors and uses code to trigger various outputs.
+The Music Maker takes inputs from the sensors and uses code to trigger various outputs as seen in the wiring diagram below:
+
+![](https://github.com/smithjg4/Music_Maker_Final_Project/blob/master/Media/Music%20Maker_Wiring_Diagram.jpg)
 
 The GY-80 module communicates with the Arduino Uno board using I2C Serial Protocol. The chip includes an accelerometer, magnetometer, thermometer, and barometer, but readings were only taken from the gyroscope for this project using source code [1]. When the device is first turned on, the gyroscope calibrates by reading in values from the module sitting on a flat surface. These initial values are used throughout the rest of the program to determine the tilt of the gyroscope. If the difference between the initial value and the current measured value is large enough, the pitch of frequency would change. 
 
